@@ -1,0 +1,23 @@
+[
+    {
+    "id": 1,
+    "name": "Batera 01",
+    "desc": "Ótimo som",
+    "value": 1000.00,
+    "image": "/01.jpg"
+},
+    {
+    "id": 2,
+    "name": "Batera 02",
+    "desc": "Ótimo som",
+    "value": 1000.00,
+    "image": "/02.jpg"
+},
+    {
+    "id": 3,
+    "name": "Batera 03",
+    "desc": "Ótimo som",
+    "value": 1000.00,
+    "image": "/01.jpg"
+}
+]
