@@ -10,7 +10,7 @@
 //             </>      
 //     )
 // }
-import s from './App.module.css'
+import s from './card.module.css'
 export const Card = ({image, name, desc, value}) => {
     return(
         <>
